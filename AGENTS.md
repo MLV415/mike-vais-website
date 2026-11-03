@@ -8,7 +8,7 @@ Complete all authorized remaining work that can be done before handing a task ba
 
 Every prompt given to the user, including prompts to paste elsewhere, must be a complete standalone prompt in a fenced text code block, so it can be copied in one action. Put explanations outside that block. These preferences apply to every task in this project, not only book-club updates.
 
-Save every new user instruction to persistent project files during the same task and explicitly confirm that it was saved in the reply. Record its scope: do not silently turn a one-off task into a recurring rule. If it appears one-off and its future applicability is unclear, ask whether to repeat it for future tasks; save the current instruction with its current-task scope in the meantime. Put project-wide rules here, book-club procedures in the workflow guide, and task-specific details in HANDOFF.md/the changelog. Resolve superseded guidance without deleting historical decisions. Local saved files are persistent on this device, not proof of synchronization to another chat/device or GitHub.
+Save every new user instruction to persistent project files during the same task and explicitly confirm that it was saved in the reply. The assistant does not need to ask permission before updating internal instruction, workflow, handoff, or changelog files. Record each instruction's scope: do not silently turn a one-off task into a recurring rule. If it appears one-off and its future applicability is unclear, ask whether to repeat it for future tasks; save the current instruction with its current-task scope in the meantime. Put project-wide rules here, book-club procedures in the workflow guide, and task-specific details in HANDOFF.md/the changelog. Resolve superseded guidance without deleting historical decisions. Local saved files are persistent on this device, not proof of synchronization to another chat/device or GitHub.
 
 ## Sci-Fi Book Club
 
@@ -32,6 +32,17 @@ Verify page counts against a specific reliable edition whenever an exact source 
 Keep public fuller synopses strictly spoiler-free: describe the premise, setting, and central tension only. Omit outcomes, contest results, deaths, hidden identities, late revelations, resolutions, and other details that a reader would reasonably prefer to discover in the book. Treat this as a recurring quality standard for every public card, not only current-poll books.
 
 Deliver Signal poll options directly in the chat, with one complete option per standalone fenced text code block so its Copy button copies only the ready-to-paste option. Keep titles, labels, numbering, and character counts outside those blocks. A file link alone is not sufficient; the saved options file may be supplementary. Include the poll title and a separate standalone fenced follow-up message with the current poll-page link when preparing a poll handoff. Use the shared Signal formatter and preserve the 100-character/no-trailing-period requirements.
+
+After every processed poll/batch update, also prepare a standalone copyable Signal closing message. It must state the winning book and vote count, the meetup date for that book, and, when known, when the next poll will start. Do not recap received suggestions in the closing message; that creates avoidable confusion and error risk. Keep this message separate from the poll options and do not include unsupported or private details.
+
+Use the user's exact approved poll-closing template unless they revise it: plain casual wording, no em dashes, no suggestions recap, and the user's chosen rocket emoji. Preserve the line breaks and quoted winner title. The template is:
+
+`Our poll for {MEETUP DATE} meetup is closed. The winner, with {VOTES} votes:`
+`"{WINNING BOOK}"`
+`
+`I'll start the next poll for {NEXT MEETUP DATE} meetup in a few weeks. Drop your book suggestions here in the chat 🚀`
+
+Create a separate active reminder in this existing Local chat for the second Friday of each month, one week before the club's third-Friday meetup, reminding the user to start the next poll. The reminder must not create an extra chat, modify files, or publish anything.
 
 Use standardized structural form options: Novel, Novella, Short Story Collection, and Anthology. Use Short Story Collection for a single author's collected stories and Anthology for an edited multi-author selection. Keep audience/genre qualifiers (e.g. middle-grade, young-adult, fantasy) and short-novel/edition nuances out of Form; retain relevant existing context in other metadata/admin notes. Do not classify by page count alone. The controlled vocabulary in scripts/book-club-forms.mjs is shared by generation and checks; extend it deliberately only for a genuinely different source-backed form.
 

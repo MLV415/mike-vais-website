@@ -2,6 +2,33 @@
 
 Updated: 2026-10-22 (America/Los_Angeles)
 
+## Exact poll-closing Signal template (saved 2026-10-23)
+
+The user revised and approved the exact recurring template, including line breaks, quoted winner title, and rocket emoji:
+
+Our poll for {MEETUP DATE} meetup is closed. The winner, with {VOTES} votes:
+"{WINNING BOOK}"
+
+I'll start the next poll for {NEXT MEETUP DATE} meetup in a few weeks. Drop your book suggestions here in the chat 🚀
+
+This supersedes the earlier no-emoji wording for poll-closing messages.
+
+## Poll-closing message and poll-start reminder update (saved 2026-10-23)
+
+The user clarified that poll-closing Signal messages should not recap suggestions, to avoid confusion or errors. They should remain plain and casual and include only the closed-poll result, winner and vote count, meetup date, and when the next poll will start if known. A separate active heartbeat reminder now runs in this existing Local chat on the second Friday of each month, one week before the third-Friday meetup, prompting the user to start the next poll. It does not create extra chats or publish anything.
+
+## Approved poll-closing Signal format (saved 2026-10-23)
+
+The user approved this style and structure for future poll-closing messages: plain, extremely casual, short sentences, no em dashes, no unsolicited emojis, no filler, and no AI-style sign-off. State that the poll is closed, name the winner and vote count, give the meetup date, and mention next-poll timing when known. Add a suggestions sentence only when new suggestions were actually recognized and added. The user's approved example is preserved in the conversation; future drafts should follow its tone and structure.
+
+## Poll-closing Signal message requirement (saved 2026-10-23)
+
+For every future processed poll or batch update, prepare a separate copyable Signal closing message. It must include the winning book and vote count, its meetup date, and genuinely new suggestions recognized and added. When relevant, include optional companion reading and the next poll's expected date/status. The assistant prepares the message; the user posts it. This recurring requirement is saved in `AGENTS.md` and `docs/book-club-data-workflow.md`.
+
+## Unpublished-change reminder runs in this chat (saved 2026-10-23)
+
+The user requested that the daily Book Club Unpublished reminder not run as a standalone task that creates extra chats. Automation `book-club-unpublished-changes` is now an active daily heartbeat attached to this existing local chat, with the same quiet-unless-actionable behavior. It does not create new chats, modify files, or publish changes.
+
 ## Publication completed
 
 The reviewed Reading List refinements were published to `main` in commit `e4cf6712fd90ca195dc6f6b81bb2029811ceffe8`. The live page was verified at https://mike-vais.pages.dev/book-club/reading/ and shows the updated full-width cards, metadata columns, section hierarchy, and date treatment.

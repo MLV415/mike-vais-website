@@ -1,5 +1,36 @@
 # Sci-Fi Book Club change log
 
+## 2026-10-26 — Internal instruction updates do not require permission
+
+- Saved the user's standing instruction that the assistant may update internal project guidance, workflow documentation, handoff notes, and changelog entries without asking permission first.
+- This does not change the existing preview and review requirement for public website changes or publication.
+
+## 2026-10-23 — Update exact poll-closing Signal template
+
+- Saved the user's exact template with its wording, line breaks, quoted winner title, and rocket emoji.
+- This supersedes the earlier no-emoji wording for this message type; suggestions are still not recapped.
+
+## 2026-10-23 — Simplify poll-closing messages and add poll-start reminder
+
+- Removed suggestions recaps from the recurring poll-closing Signal message format.
+- Added active heartbeat automation `book-club-poll-start-reminder` in the existing Local chat for the second Friday of each month, one week before the third-Friday meetup.
+- The reminder only prompts the user to start the next poll; it does not create chats, modify files, or publish changes.
+
+## 2026-10-23 — Approved casual poll-closing Signal format
+
+- Saved the user's preferred plain, extremely casual format: poll closed, winner and vote count, meetup date, and next-poll timing when known.
+- Saved exclusions for this message type: no em dashes, unsolicited emojis, filler, or AI-style sign-offs. Add suggestions only when new suggestions were actually recognized and added.
+
+## 2026-10-23 — Add poll-closing Signal message to routine handoff
+
+- Saved the recurring requirement to prepare a separate copyable Signal message after every processed poll/batch update.
+- Required contents: winning book and vote count, meetup date, and genuinely new suggestions recognized and added; optional companion and next-poll status may be included when relevant.
+
+## 2026-10-23 — Keep unpublished-change reminders in the existing chat
+
+- Converted `book-club-unpublished-changes` from a standalone project task to an active daily heartbeat attached to this local chat.
+- The reminder stays quiet when there are no actual unpublished changes and no longer creates extra Book Club Unpublished chats.
+
 ## 2026-10-22 — Published Reading List refinements
 
 - Published the reviewed full-width Reading List card layout, consistent identity columns, metadata columns, stronger section hierarchy, and improved date emphasis to `main` in commit `e4cf6712fd90ca195dc6f6b81bb2029811ceffe8`.
