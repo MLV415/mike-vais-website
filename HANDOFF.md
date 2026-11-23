@@ -1,6 +1,49 @@
 # Sci-fi Book Club handoff
 
-Updated: 2026-10-22 (America/Los_Angeles)
+Updated: 2026-11-21 (America/Los_Angeles)
+
+## Meetup planning by length band (saved November 22, 2026)
+
+The page-count bands now describe the meetup plan as well as the poll grouping: a Short plan may select two or three books to reach roughly 200 combined pages for one meetup; a Medium plan selects one book for one meetup; and a Long plan selects one book across multiple explicit third-Friday meetup dates. Future poll reconciliation must support multiple Short selections and multi-date Long reading spans. The current January Short poll remains unchanged by this planning clarification.
+
+## Signal poll size guardrail (saved November 21, 2026)
+
+Signal polls support at most 10 entries. For poll planning, count currently eligible records by page-count band: Short is under 200 pages, Medium is 200–399 pages, and Long is 400 pages or more. The current canonical counts are Short 8, Medium 10, and Long 2. No category currently exceeds the limit. If a category exceeds 10, warn the user and decide the solution together for that poll rather than silently trimming or splitting it.
+
+## Short Current Poll preparation (unpublished, November 21, 2026)
+
+The January 15, 2027 Current Poll now contains the eight currently eligible Short books in ascending page-count order, with title A–Z as the tie-breaker: B26, B25, B01, B02, B22, B21, B05, and B06. The shared formatter generated eight complete Signal options in the same order, plus a poll title and follow-up message in `docs/book-club-signal-options.md`. No poll posting, publication, or votes have been recorded. The user must review the unpublished Current Poll preview and the copyable options before posting or publishing.
+
+## Signal transcript import checkpoint (received November 21, 2026)
+
+The user pasted the next Signal export in this Local chat. The latest section is labeled “Yesterday”; its date is resolved as **2026-11-20** from the export’s explicit “Friday, November 20, 2026” meetup heading and the surrounding message sequence. The final message time is not shown, and the transcript provides no timezone. Processing date is separately **2026-11-21, America/Los_Angeles**. Use the November 20 date as the next checkpoint, with a small overlap if the next export begins near that date; do not invent a time or timezone.
+
+### Extraction and reconciliation
+
+- New suggestions requiring source research before canonical records are added: *January Fifteenth* by Rachel Swirsky; *On the Calculation of Volume* by Solvej Balle; *The Employees* by Olga Ravn; *The Devourers* by Indra Das; *Childhood’s End* by Arthur C. Clarke; and *The Ice Owl*, whose author and exact work are not identified.
+- The earlier unresolved *The Machine Stops* by E. M. Forster remains pending from the prior checkpoint. No contributor identities or raw chat text are being added to public data.
+- Existing or non-suggestion references were deduplicated: *Beggars in Spain*, *The Hemingway Hoax*, and *We* already have records; *The Peripheral* and *Pluribus* were discussion about screen/book media, not nominations in this excerpt. Venue planning and meetup logistics were not imported as book data.
+- The November 20 meetup occurred. B03 *Beggars in Spain* remains the discussed novella, with the expanded novel optional; B04 *The Hemingway Hoax* remains the optional companion. Both are now moved from current reading to Reading List history for November 2026. B10 *There Is No Antimemetics Division* is promoted to current reading for the December 18, 2026 meetup.
+- No new poll was posted or closed in this transcript. The verified December result remains *There Is No Antimemetics Division* with 5 votes, and the January 15, 2027 Current Poll placeholder remains bookless until options are selected.
+- The transcript includes a short-read suggestion cluster but does not establish a January poll selection, vote counts, or a new meetup date. Exact metadata, edition counts, covers, and verified links remain unresolved for the new suggestions.
+
+The six new suggestions and the carried-over *The Machine Stops* record have now been researched and added canonically as B20–B26. Each has a source-backed synopsis, single-number edition page count, form, cover, and verified links where available. The *On the Calculation of Volume* suggestion is normalized to the English Book I volume because that is the separately published English edition researched. *The Machine Stops* is recorded as a Short Story, a deliberate extension of the controlled form vocabulary for a genuinely different structure.
+
+### Research and canonical admin update (completed November 21, 2026)
+
+- B20 *January Fifteenth* — Rachel Swirsky; Macmillan paperback ISBN 9781250198945; 240 pages; Novella; 2022; publisher page retained.
+- B21 *On the Calculation of Volume (Book I)* — Solvej Balle; New Directions paperback ISBN 9780811237253; 160 pages; Novel; original Danish publication 2020; English Book I normalization and translation context recorded.
+- B22 *The Employees* — Olga Ravn; New Directions paperback ISBN 9780811234825; 144 pages; Novel; original Danish publication 2018; translated-by and award-shortlist context recorded.
+- B23 *The Devourers* — Indra Das; Penguin Random House paperback ISBN 9781101967539; 320 pages; Novel; 2015; Lambda Literary Award context recorded.
+- B24 *Childhood’s End* — Arthur C. Clarke; Del Rey paperback ISBN 9780345444059; 256 pages; Novel; 1953; the edition note records the 2001 paperback context.
+- B25 *The Ice Owl* — Carolyn Ives Gilman; Phoenix Pick paperback ISBN 9781612421100; 44 pages; Novella; 2011; official author and award-source context resolves the previously unknown author.
+- B26 *The Machine Stops* — E. M. Forster; Start Classics ebook ISBN 9781681460277; 34 pages; Short Story; 1909; the edition note records that collected and illustrated editions vary.
+- Covers were cached into repository assets with source URLs, rights notes, retrieval metadata, and checksums. B20, B21, and B23–B25 use ISBN-matched Open Library covers; B22 and B26 use verified publisher-hosted source images because the corresponding Open Library ISBN cover endpoints were unavailable.
+- The exact Signal descriptions were checked against the individual 40-character description budgets and the 100-character complete-option limit. No current poll books were selected, so the January 15, 2027 Current Poll page remains a bookless placeholder.
+
+### Local preview and checks
+
+The unpublished preview is running at `http://127.0.0.1:4196/book-club/` with Reading List at `/book-club/reading/`, Backlog at `/book-club/backlog/`, and Admin at `/book-club/backlog/admin/`. Build and static checks passed with 0 current-poll cards, 20 eligible backlog cards, and 26 admin records. Link tests (6/6), image verification (26/26), and cover-workflow tests (4/4) passed. Responsive Chromium checks had already passed for the four book-club routes before this data-only expansion; the new records are included in the same generated routes. No push, merge, deployment, or publication occurred.
 
 ## Exact poll-closing Signal template (saved 2026-10-23)
 
@@ -189,7 +232,7 @@ New preferences and one-off publication approval are saved in project files and 
 
 The user's newest recurring preferences are saved in AGENTS.md and docs/book-club-data-workflow.md: Wikipedia then Goodreads on the first line; other resources on a separate line below labeled Author Site and Publisher Site (Book Site reserved for a distinct official book website); standardized structural Form options rather than audience/genre qualifiers or slash variants. This supersedes the previous single-row/short-label presentation, while preserving every saved URL, cover, verification note, and unrelated page.
 
-Current form vocabulary is Novel, Novella, Short Story Collection, Anthology, enforced by scripts/book-club-forms.mjs during generation/static verification. Changed only B04 to Novella, B09 to Novel, and B05's casing to Short Story Collection. Kept the meaningful single-author collection versus edited multi-author anthology distinction, and all existing edition/award nuance. Forms were not inferred from page counts. Source evidence is logged in the changelog.
+At that earlier point, the form vocabulary was Novel, Novella, Short Story Collection, Anthology, enforced by scripts/book-club-forms.mjs during generation/static verification. That vocabulary is superseded by the November 21 addition of Short Story for B26. The earlier changes were B04 to Novella, B09 to Novel, and B05's casing to Short Story Collection. The meaningful single-author collection versus edited multi-author anthology distinction and all existing edition/award nuance remain intact. Forms were not inferred from page counts. Source evidence is logged in the changelog.
 
 Task status: implementation, validation, and desktop/mobile inspection complete; no authorized assistant work remains for this follow-up. All new instructions and final results are saved locally. The user's only remaining step is preview review and explicit publication approval if desired. Preview stays at port 4183; nothing committed, pushed, merged, or published.
 

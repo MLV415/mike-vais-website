@@ -1,66 +1,72 @@
-# Next poll: December 18, 2026
+# Next poll: January 15, 2027
 
-Unpublished preview draft. Includes all seven eligible Medium books (200–399 pages) after the October 13 transcript reconciliation. Every option below is generated using the shared Signal formatter and fits 100 characters. No shortened title/surname or trailing description period. Poll posting/votes have not been recorded; one book will be chosen, but the voting mode has not been supplied.
+Unpublished preview draft. Includes all eight currently eligible Short books under 200 pages. Every option below is generated using the shared Signal formatter and fits the 100-character limit. Poll posting and votes have not been recorded.
 
 ## Poll title
 
 ```text
-Vote for Dec 18th meetup! These are medium-length books (200-399 pages)
+Vote for Jan 15th meetup! These are short books (under 200 pages)
 ```
 
 ## Options
 
-B07 · 96/100 characters
+B26 · 91/100 characters
 
 ```text
-Infernal Desire Machines of Dr. Hoffman - Carter | Machines distort a city’s reality | 224 pages
+The Machine Stops - Forster | An underground society depends on a global machine | 34 pages
 ```
 
-B08 · 99/100 characters
+B25 · 84/100 characters
 
 ```text
-The Black Cloud - Hoyle | Scientists race to understand a black cloud threatening Earth | 224 pages
+The Ice Owl - Gilman | A teenager seeks a tutor during a planetary revolt | 44 pages
 ```
 
-B10 · 98/100 characters
+B01 · 95/100 characters
 
 ```text
-There Is No Antimemetics Division - Hughes | A group fights threats erased from memory | 288 pages
+Seven Views of Olduvai Gorge - Resnick | Aliens reconstruct humanity’s rise and fall | 50 pages
 ```
 
-B09 · 97/100 characters
+B02 · 94/100 characters
 
 ```text
-A Wizard’s Guide to Defensive Baking - Kingfisher | A baker uses bread magic to fight | 318 pages
+Binti - Okorafor | A gifted student leaves Earth for university and faces conflict | 104 pages
 ```
 
-B11 · 82/100 characters
+B22 · 86/100 characters
 
 ```text
-The Ministry of Time - Bradley | A civil servant hosts a time traveler | 352 pages
+The Employees - Ravn | A starship crew rethinks work, bodies, and humanity | 144 pages
 ```
 
-B19 · 91/100 characters
+B21 · 94/100 characters
 
 ```text
-The Divine Gardener’s Handbook - Snow | A gardener joins a rival amid rebellion | 368 pages
+On the Calculation of Volume (Book I) - Balle | A rare-book dealer repeats one day | 160 pages
 ```
 
-B12 · 89/100 characters
+B05 · 98/100 characters
 
 ```text
-The Windup Girl - Bacigalupi | A manager searches for food in future Thailand | 376 pages
+Lesser Known Monsters of the 21st Century - Fu | Uncanny stories reshape ordinary life | 184 pages
+```
+
+B06 · 91/100 characters
+
+```text
+Camp Concentration - Disch | Prisoners undergo a lethal intelligence experiment | 192 pages
 ```
 
 ## Follow-up message (after this update is published)
 
 ```text
-The poll options have to be short, so I’ve put more information about each book—including summaries, themes, page counts, and links to learn more—on our current poll page:
+The poll options have to be short, so I’ve put more information about each book, including summaries, themes, page counts, and links to learn more, on our current poll page:
 
 https://mike-vais.pages.dev/book-club/
 
-Take a look if you’d like more detail before voting 🙂
+Take a look if you’d like more detail before voting
 ```
 
-The follow-up above is ready to post after the current poll page is live. Import checkpoint: October 13, 2026 (date only; time and timezone unknown).
+The follow-up above is ready to post after the Current Poll page is published. Poll date: January 15, 2027.
 

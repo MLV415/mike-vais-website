@@ -6,7 +6,7 @@ import { throws } from "node:assert/strict";
 import { coverUrl, verifyLocalCover } from "./book-club-covers.mjs";
 import { publicBookLinks } from "./book-club-links.mjs";
 import { verifyBookForm } from "./book-club-forms.mjs";
-import { formatMeetupDates } from "./book-club-dates.mjs";
+import { formatMeetupDates, formatMeetupDateWithOrdinal } from "./book-club-dates.mjs";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const data = JSON.parse(await readFile(join(root, "data/book-club.json"), "utf8"));
@@ -30,6 +30,7 @@ const currentBooks = allBooks.filter((book) => book.currentPoll).sort((a, b) => 
 const readingBooks = allBooks.filter((book) => book.readingFeed).sort((a, b) => b.readingFeed.sortKey - a.readingFeed.sortKey || a.title.localeCompare(b.title));
 const currentReading = readingBooks.filter((book) => book.readingFeed.state === "current");
 const upNextReading = readingBooks.filter((book) => book.readingFeed.state === "up-next");
+const currentPollDateLabel = formatMeetupDateWithOrdinal(data.currentPollDate);
 const publicBannedCopy = /Vote for our next book|short books|Multiple votes allowed|These are &lt;200 pages|Longer books next poll|small orbit|SHORT LIST|one next read|See all 14|Opens the Signal|Suggested By|Stefan|Liam|Irene|Celeste|Internal|Research Status|Eligibility Status|Last Poll|Total Votes/;
 const adminBannedCopy = /Poll premise|pollPremise|Suggested By|Stefan|Liam|Irene|Celeste|Personal website|mike vais|Author Full Name|Research Status/;
 
@@ -44,7 +45,7 @@ assert(count(reading, 'class="reading-feature current"') === 1 && count(reading,
 assert(reading.includes("Reading List") && reading.includes("Current Poll") && reading.includes("Book Backlog"), "reading list navigation is incomplete");
 assert(reading.includes("Currently reading") && reading.includes("Up next") && reading.includes("Newest to oldest"), "reading list labels are incomplete");
 assert(readingBooks.every((book) => reading.includes(`data-book-id="${book.recordId}"`) && reading.includes(`${book.pageCountDisplay} pages`) && reading.includes(`${book.originalPublicationYear}`) && reading.includes(formatMeetupDates(book.readingFeed.meetupDates))), "reading feed is missing canonical book metadata");
-assert(currentBooks.length === 0 ? current.includes("NEXT POLL DATE") && current.includes("January 15th, 2027") && current.includes("No books selected yet") : current.includes("VOTING FOR") && current.includes("December 18th, 2026") && !current.includes("POLLING FOR"), "current poll placeholder or voting copy is missing or incorrect");
+assert(currentBooks.length === 0 ? current.includes("NEXT POLL DATE") && current.includes(currentPollDateLabel) && current.includes("No books selected yet") : current.includes("VOTING FOR") && current.includes(currentPollDateLabel) && !current.includes("POLLING FOR"), "current poll placeholder or voting copy is missing or incorrect");
 const labeledReadingBooks = readingBooks.filter((book) => book.readingFeed.note);
 assert(count(reading, 'class="reading-note"') === labeledReadingBooks.length && reading.includes("Full Novel Optional") && reading.includes("Optional") && !reading.includes("Optional Read"), "reading-list labels are missing or stale");
 assert(!/<a\s/.test(reading.replace(/[\s\S]*?<\/header>/, "")), "reading feed cards contain unexpected links");

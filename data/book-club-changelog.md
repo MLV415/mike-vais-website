@@ -1,5 +1,35 @@
 # Sci-Fi Book Club change log
 
+## 2026-11-22 — Meetup planning by length band
+
+- Saved the recurring planning rule that Short books may be selected two or three at a time to reach roughly 200 combined pages for one meetup, Medium polls select one book for one meetup, and Long selections are scheduled across multiple explicit third-Friday meetup dates.
+- Updated poll-closing and Reading List reconciliation guidance to support multiple Short selections and multi-date Long plans. The current January Short poll was not changed by this clarification.
+
+## 2026-11-21 — Signal poll size guardrail
+
+- Saved the recurring rule that Signal polls may contain at most 10 entries.
+- Before preparing a poll, count currently eligible books in three page-count bands: Short under 200 pages, Medium 200–399 pages, and Long 400 pages or more. Warn the user if any band exceeds 10 entries and decide the solution together for that poll; do not silently trim or split the options.
+- Current canonical planning counts are Short 8, Medium 10, and Long 2. No category currently exceeds the limit.
+
+## 2026-11-21 — Prepare January Short poll (unpublished)
+
+- Set the January 15, 2027 Current Poll to the eight currently eligible Short books under 200 pages: B01, B02, B05, B06, B21, B22, B25, and B26, in page-count order.
+- Generated the eight complete Signal options with the shared formatter, plus the poll title and current-poll-page follow-up message, in `docs/book-club-signal-options.md`.
+- No poll results, posting, publication, or votes were recorded. This remains unpublished pending review.
+- Reordered the canonical poll order and saved Signal options by ascending page count, with title A–Z as the tie-breaker: 34, 44, 50, 104, 144, 160, 184, and 192 pages. This is now the recurring poll-option ordering rule.
+
+## 2026-11-21 — Signal transcript checkpoint and November reading-state transition
+
+- Recorded the pasted transcript’s latest checkpoint as 2026-11-20, resolved from the export’s explicit Friday, November 20, 2026 meetup heading; the final message time and timezone are unknown. Processing date is 2026-11-21, America/Los_Angeles.
+- Extracted six new suggestions for later source research: *January Fifteenth* by Rachel Swirsky, *On the Calculation of Volume* by Solvej Balle, *The Employees* by Olga Ravn, *The Devourers* by Indra Das, *Childhood’s End* by Arthur C. Clarke, and *The Ice Owl* with author unresolved. Carried forward the prior unresolved *The Machine Stops* by E. M. Forster.
+- Confirmed the November 20 meetup occurred and moved B03 *Beggars in Spain* and optional B04 *The Hemingway Hoax* from current reading to Reading List history. Promoted B10 *There Is No Antimemetics Division* to current reading for December 18, 2026.
+- No new poll result or vote history was present. The December winner and January 15, 2027 no-books-yet poll placeholder remain unchanged.
+- No new canonical suggestion rows were added before research; incomplete metadata, covers, and links are not shipped as manual-review records.
+- Completed source research and canonical admin updates for B20–B26. B20 *January Fifteenth* is a 240-page Macmillan paperback novella; B21 *On the Calculation of Volume (Book I)* is a 160-page New Directions paperback novel; B22 *The Employees* is a 144-page New Directions paperback novel; B23 *The Devourers* is a 320-page Penguin Random House paperback novel; B24 *Childhood’s End* is a 256-page Del Rey paperback novel; B25 *The Ice Owl* is a 44-page Phoenix Pick novella by Carolyn Ives Gilman; and B26 *The Machine Stops* is a 34-page Start Classics ebook short story by E. M. Forster. ISBN/edition context and source-backed metadata are recorded in canonical admin data.
+- Cached all seven new cover assets with source URLs, rights notes, retrieval metadata, and checksums. The Machine Stops required a publisher-hosted image after its Open Library ISBN cover endpoint was unavailable; The Employees likewise uses the verified New Directions source image.
+- Extended the controlled structural form vocabulary with `Short Story` for B26, a source-backed structure distinct from Novel, Novella, Short Story Collection, and Anthology. Updated the project guidance and workflow documentation accordingly.
+- Local build/static checks passed with 0 current-poll cards, 20 eligible backlog cards, and 26 admin records. Link tests (6/6), image verification (26/26), and cover-workflow tests (4/4) passed. Preview remains unpublished at `http://127.0.0.1:4196/book-club/`.
+
 ## 2026-10-26 — Internal instruction updates do not require permission
 
 - Saved the user's standing instruction that the assistant may update internal project guidance, workflow documentation, handoff notes, and changelog entries without asking permission first.

@@ -1,5 +1,5 @@
 {
-  "dataVersion": "2026-10-22",
+  "dataVersion": "2026-11-21",
   "currentPollDate": "2027-01-15",
   "source": "Sci-Fi Book Club Source of Truth.xlsx",
   "books": [
@@ -10,8 +10,8 @@
       "displayAuthor": "Mike Resnick",
       "authorLastName": "Resnick",
       "editorCredit": null,
-      "currentPoll": false,
-      "currentPollOrder": null,
+      "currentPoll": true,
+      "currentPollOrder": 3,
       "lastPollDate": "2026-10-01",
       "lastPollVotes": 5,
       "totalPolls": 1,
@@ -82,8 +82,8 @@
       "displayAuthor": "Nnedi Okorafor",
       "authorLastName": "Okorafor",
       "editorCredit": null,
-      "currentPoll": false,
-      "currentPollOrder": null,
+      "currentPoll": true,
+      "currentPollOrder": 4,
       "lastPollDate": "2026-10-01",
       "lastPollVotes": 1,
       "totalPolls": 1,
@@ -239,13 +239,15 @@
         }
       ],
       "lastVerifiedDate": "2026-10-13",
-      "websiteDisplayNotes": "Currently reading the voted novella for November 20, 2026 meetup; full novel optional · Retired: No",
+      "websiteDisplayNotes": "Read November 2026 · voted novella for November 20, 2026 meetup; full novel optional · Retired: No",
       "readingFeed": {
-        "state": "current",
+        "state": "read",
         "month": "November 2026",
         "sortKey": 202611,
         "note": "Full Novel Optional",
-        "meetupDates": ["2026-11-20"]
+        "meetupDates": [
+          "2026-11-20"
+        ]
       },
       "eligibilityStatus": "Excluded"
     },
@@ -321,14 +323,16 @@
         }
       ],
       "lastVerifiedDate": "2026-10-13",
-      "websiteDisplayNotes": "Selected optional second read for November 20, 2026 meetup; not yet marked read · Retired: No",
+      "websiteDisplayNotes": "Read November 2026 · selected optional second read for November 20, 2026 meetup · Retired: No",
       "readingFeed": {
-        "state": "current",
+        "state": "read",
         "month": "November 2026",
         "sortKey": 202611,
         "optional": true,
         "note": "Optional",
-        "meetupDates": ["2026-11-20"]
+        "meetupDates": [
+          "2026-11-20"
+        ]
       },
       "eligibilityStatus": "Excluded"
     },
@@ -339,8 +343,8 @@
       "displayAuthor": "Kim Fu",
       "authorLastName": "Fu",
       "editorCredit": null,
-      "currentPoll": false,
-      "currentPollOrder": null,
+      "currentPoll": true,
+      "currentPollOrder": 7,
       "lastPollDate": "2026-10-01",
       "lastPollVotes": 6,
       "totalPolls": 1,
@@ -413,8 +417,8 @@
       "displayAuthor": "Thomas M. Disch",
       "authorLastName": "Disch",
       "editorCredit": null,
-      "currentPoll": false,
-      "currentPollOrder": null,
+      "currentPoll": true,
+      "currentPollOrder": 8,
       "lastPollDate": "2026-10-01",
       "lastPollVotes": 1,
       "totalPolls": 1,
@@ -758,12 +762,14 @@
         }
       ],
       "lastVerifiedDate": "2026-10-02",
-      "websiteDisplayNotes": "Selected primary read for December 18, 2026 meetup; not yet marked read · Retired: No",
+      "websiteDisplayNotes": "Currently reading for December 18, 2026 meetup · Retired: No",
       "readingFeed": {
-        "state": "up-next",
+        "state": "current",
         "month": "December 2026",
         "sortKey": 202612,
-        "meetupDates": ["2026-12-18"]
+        "meetupDates": [
+          "2026-12-18"
+        ]
       }
     },
     {
@@ -1111,7 +1117,9 @@
         "state": "read",
         "month": "June 2026",
         "sortKey": 202606,
-        "meetupDates": ["2026-06-19"]
+        "meetupDates": [
+          "2026-06-19"
+        ]
       },
       "lastVerifiedDate": "2026-10-02",
       "externalLinks": [
@@ -1186,7 +1194,10 @@
         "state": "read",
         "month": "July–August 2026",
         "sortKey": 202608,
-        "meetupDates": ["2026-07-17", "2026-08-21"]
+        "meetupDates": [
+          "2026-07-17",
+          "2026-08-21"
+        ]
       },
       "lastVerifiedDate": "2026-10-02",
       "externalLinks": [
@@ -1253,7 +1264,9 @@
         "state": "read",
         "month": "September 2026",
         "sortKey": 202609,
-        "meetupDates": ["2026-09-18"]
+        "meetupDates": [
+          "2026-09-18"
+        ]
       },
       "lastVerifiedDate": "2026-10-02",
       "externalLinks": [
@@ -1339,7 +1352,9 @@
         "state": "read",
         "month": "October 2026",
         "sortKey": 202610,
-        "meetupDates": ["2026-10-16"]
+        "meetupDates": [
+          "2026-10-16"
+        ]
       },
       "lastVerifiedDate": "2026-10-02",
       "externalLinks": [
@@ -1426,6 +1441,529 @@
         }
       ],
       "lastVerifiedDate": "2026-10-13"
+    },
+    {
+      "recordId": "B20",
+      "slug": "january-fifteenth",
+      "title": "January Fifteenth",
+      "displayAuthor": "Rachel Swirsky",
+      "authorLastName": "Swirsky",
+      "editorCredit": null,
+      "eligibilityStatus": "Eligible",
+      "currentPoll": false,
+      "currentPollOrder": null,
+      "lastPollDate": null,
+      "lastPollVotes": null,
+      "totalPolls": null,
+      "totalVotes": null,
+      "pageCountDisplay": "240",
+      "pageCountSortKey": 240,
+      "form": "Novella",
+      "originalPublicationYear": 2022,
+      "longSynopsis": "Four women experience a near-future United States shaped by an annual universal basic-income payment.",
+      "pollDescription": "Four lives meet a near-future basic-income day",
+      "vibe": [
+        "Thoughtful",
+        "Social",
+        "Speculative"
+      ],
+      "themes": [
+        "Universal basic income",
+        "Inequality",
+        "Family",
+        "Political choices",
+        "Social change"
+      ],
+      "awards": [],
+      "sources": [
+        "https://us.macmillan.com/books/9781250198945/januaryfifteenth/",
+        "https://sf-encyclopedia.com/entry/swirsky_rachel"
+      ],
+      "cover": {
+        "url": "https://covers.openlibrary.org/b/isbn/9781250198945-L.jpg?default=false",
+        "sourceUrl": "https://openlibrary.org/isbn/9781250198945",
+        "status": "Verified Open Library cover image",
+        "sourceNote": "Specific Open Library ISBN cover matched to the Macmillan Tordotcom edition and visually checked for title and author before repository import.",
+        "rightsNote": "Cover copyright belongs to its respective rights holders. Open Library catalog image retained with its catalog source for identification and attribution. Repository hosting does not imply a license transfer.",
+        "localPath": "/assets/book-club/covers/january-fifteenth-57bb68894b59.jpg",
+        "sha256": "57bb68894b593f5d9473ad788967418a218eef20b04d91937ad2e26c74dbcd88",
+        "downloadedFrom": "https://covers.openlibrary.org/b/isbn/9781250198945-L.jpg?default=false",
+        "cachedAt": "2026-11-21T20:13:23.260Z"
+      },
+      "editionNote": "Macmillan lists 240 pages for paperback ISBN 9781250198945. The work was published by Tordotcom in 2022; other formats may differ.",
+      "websiteDisplayNotes": "Suggested via Signal · Retired: No",
+      "externalLinks": [
+        {
+          "label": "Goodreads",
+          "url": "https://www.goodreads.com/book/show/60461769.January_Fifteenth"
+        },
+        {
+          "label": "Publisher page",
+          "url": "https://us.macmillan.com/books/9781250198945/januaryfifteenth/",
+          "public": true,
+          "publicLabel": "Publisher Site",
+          "verifiedDate": "2026-11-21",
+          "verificationNote": "Specific Macmillan book page confirms title, author, novella form, 2022 publication, and 240-page paperback edition."
+        }
+      ],
+      "lastVerifiedDate": "2026-11-21"
+    },
+    {
+      "recordId": "B21",
+      "slug": "on-the-calculation-of-volume-book-i",
+      "title": "On the Calculation of Volume (Book I)",
+      "displayAuthor": "Solvej Balle",
+      "authorLastName": "Balle",
+      "editorCredit": null,
+      "eligibilityStatus": "Eligible",
+    "currentPoll": true,
+    "currentPollOrder": 6,
+      "lastPollDate": null,
+      "lastPollVotes": null,
+      "totalPolls": null,
+      "totalVotes": null,
+      "pageCountDisplay": "160",
+      "pageCountSortKey": 160,
+      "form": "Novel",
+      "originalPublicationYear": 2020,
+      "longSynopsis": "A rare-book dealer wakes to the same November 18 and tries to understand a life outside ordinary time.",
+      "pollDescription": "A rare-book dealer repeats one day",
+      "vibe": [
+        "Meditative",
+        "Hypnotic",
+        "Philosophical"
+      ],
+      "themes": [
+        "Time",
+        "Memory",
+        "Isolation",
+        "Connection",
+        "Meaning"
+      ],
+      "awards": [
+        {
+          "name": "International Booker Prize",
+          "category": "Translated Literature",
+          "status": "Shortlist"
+        },
+        {
+          "name": "National Book Award",
+          "category": "Translated Literature",
+          "status": "Longlist"
+        }
+      ],
+      "sources": [
+        "https://www.ndbooks.com/book/on-the-calculation-of-volume-book-i/",
+        "https://en.wikipedia.org/wiki/On_the_Calculation_of_Volume"
+      ],
+      "cover": {
+        "url": "https://covers.openlibrary.org/b/isbn/9780811237253-L.jpg?default=false",
+        "sourceUrl": "https://openlibrary.org/isbn/9780811237253",
+        "status": "Verified Open Library cover image",
+        "sourceNote": "Specific Open Library ISBN cover matched to the New Directions Book I paperback and visually checked for title and author before repository import.",
+        "rightsNote": "Cover copyright belongs to its respective rights holders. Open Library catalog image retained with its catalog source for identification and attribution. Repository hosting does not imply a license transfer.",
+        "localPath": "/assets/book-club/covers/on-the-calculation-of-volume-book-i-45f707a99075.jpg",
+        "sha256": "45f707a99075ef1eb50508991a0029b199f6c4e9ed07c6e49a3ecc9a49c2cfed",
+        "downloadedFrom": "https://covers.openlibrary.org/b/isbn/9780811237253-L.jpg?default=false",
+        "cachedAt": "2026-11-21T20:13:23.263Z"
+      },
+      "editionNote": "New Directions lists 160 pages for the English paperback ISBN 9780811237253, translated by Barbara J. Haveland. The suggested title is normalized to Book I because the English series has separate numbered volumes.",
+      "websiteDisplayNotes": "Suggested via Signal · Retired: No",
+      "externalLinks": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/On_the_Calculation_of_Volume"
+        },
+        {
+          "label": "Goodreads",
+          "url": "https://www.goodreads.com/book/show/225379775-on-the-calculation-of-volume-i"
+        },
+        {
+          "label": "Publisher page",
+          "url": "https://www.ndbooks.com/book/on-the-calculation-of-volume-book-i/",
+          "public": true,
+          "publicLabel": "Publisher Site",
+          "verifiedDate": "2026-11-21",
+          "verificationNote": "Specific New Directions book page confirms Book I, author, translator, novel form, awards, and 160-page paperback edition."
+        }
+      ],
+      "lastVerifiedDate": "2026-11-21"
+    },
+    {
+      "recordId": "B22",
+      "slug": "the-employees",
+      "title": "The Employees",
+      "displayAuthor": "Olga Ravn",
+      "authorLastName": "Ravn",
+      "editorCredit": null,
+      "eligibilityStatus": "Eligible",
+    "currentPoll": true,
+    "currentPollOrder": 5,
+      "lastPollDate": null,
+      "lastPollVotes": null,
+      "totalPolls": null,
+      "totalVotes": null,
+      "pageCountDisplay": "144",
+      "pageCountSortKey": 144,
+      "form": "Novel",
+      "originalPublicationYear": 2018,
+      "longSynopsis": "Human and humanoid crew members give testimony aboard a starship after strange objects alter their relationship to work and embodiment.",
+      "pollDescription": "A starship crew rethinks work, bodies, and humanity",
+      "vibe": [
+        "Strange",
+        "Dystopian",
+        "Literary"
+      ],
+      "themes": [
+        "Labor",
+        "Humanity",
+        "Transhumanism",
+        "Corporate power",
+        "Alienation"
+      ],
+      "awards": [
+        {
+          "name": "International Booker Prize",
+          "category": "Translated Literature",
+          "status": "Shortlist"
+        },
+        {
+          "name": "Ursula K. Le Guin Prize",
+          "category": "Fiction",
+          "status": "Shortlist"
+        }
+      ],
+      "sources": [
+        "https://www.ndbooks.com/book/the-employees/",
+        "https://www.penguin.co.uk/books/469043/the-employees-by-ravn-olga/9781405976794"
+      ],
+      "cover": {
+        "url": "https://cdn.sanity.io/images/p34gzxcg/production/87eefe2cc6fe29be707720719ac8a1a45d3dacc5-1350x2175.jpg?auto=format&w=500",
+        "sourceUrl": "https://www.ndbooks.com/book/the-employees/",
+        "status": "Verified publisher cover image",
+        "sourceNote": "Official New Directions cover image for paperback ISBN 9780811234825; title and author visually checked before repository import.",
+        "rightsNote": "Cover copyright belongs to its respective rights holders. Publisher product image retained with its original source for identification and attribution. Repository hosting does not imply a license transfer.",
+        "localPath": "/assets/book-club/covers/the-employees-f99b3429a61d.avif",
+        "sha256": "f99b3429a61d8e687bc3b44d08d1a62f008b5144b392e0ced26d8e3a045c3fab",
+        "downloadedFrom": "https://cdn.sanity.io/images/p34gzxcg/production/87eefe2cc6fe29be707720719ac8a1a45d3dacc5-1350x2175.jpg?auto=format&w=500",
+        "cachedAt": "2026-11-21T20:13:23.265Z"
+      },
+      "editionNote": "New Directions lists 144 pages for paperback ISBN 9780811234825. The English translation is by Martin Aitken; the original Danish publication was in 2018.",
+      "websiteDisplayNotes": "Suggested via Signal · Retired: No",
+      "externalLinks": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/The_Employees"
+        },
+        {
+          "label": "Goodreads",
+          "url": "https://www.goodreads.com/book/show/53780642"
+        },
+        {
+          "label": "Publisher page",
+          "url": "https://www.ndbooks.com/book/the-employees/",
+          "public": true,
+          "publicLabel": "Publisher Site",
+          "verifiedDate": "2026-11-21",
+          "verificationNote": "Specific New Directions book page confirms title, author, translation, novel form, awards, and 144-page paperback edition."
+        }
+      ],
+      "lastVerifiedDate": "2026-11-21"
+    },
+    {
+      "recordId": "B23",
+      "slug": "the-devourers",
+      "title": "The Devourers",
+      "displayAuthor": "Indra Das",
+      "authorLastName": "Das",
+      "editorCredit": null,
+      "eligibilityStatus": "Eligible",
+      "currentPoll": false,
+      "currentPollOrder": null,
+      "lastPollDate": null,
+      "lastPollVotes": null,
+      "totalPolls": null,
+      "totalVotes": null,
+      "pageCountDisplay": "320",
+      "pageCountSortKey": 320,
+      "form": "Novel",
+      "originalPublicationYear": 2015,
+      "longSynopsis": "In Kolkata, a professor records a stranger’s account of shapeshifters whose history spans Mughal India and the modern world.",
+      "pollDescription": "A professor records a shapeshifter's dark history",
+      "vibe": [
+        "Lush",
+        "Dark",
+        "Mythic"
+      ],
+      "themes": [
+        "Shapeshifters",
+        "Folklore",
+        "Identity",
+        "Desire",
+        "History"
+      ],
+      "awards": [
+        {
+          "name": "Lambda Literary Award",
+          "category": "Science Fiction, Fantasy & Horror",
+          "status": "Winner"
+        }
+      ],
+      "sources": [
+        "https://www.penguinrandomhouse.com/books/534499/the-devourers-by-indra-das/",
+        "https://en.wikipedia.org/wiki/The_Devourers"
+      ],
+      "cover": {
+        "url": "https://covers.openlibrary.org/b/isbn/9781101967539-L.jpg?default=false",
+        "sourceUrl": "https://openlibrary.org/isbn/9781101967539",
+        "status": "Verified Open Library cover image",
+        "sourceNote": "Specific Open Library ISBN cover matched to the Penguin Random House paperback and visually checked for title and author before repository import.",
+        "rightsNote": "Cover copyright belongs to its respective rights holders. Open Library catalog image retained with its catalog source for identification and attribution. Repository hosting does not imply a license transfer.",
+        "localPath": "/assets/book-club/covers/the-devourers-932dc992c92d.jpg",
+        "sha256": "932dc992c92df1b6b9920f27478dc7db76d47e1206a7e7f4f7943c7da64a61e4",
+        "downloadedFrom": "https://covers.openlibrary.org/b/isbn/9781101967539-L.jpg?default=false",
+        "cachedAt": "2026-11-21T20:13:23.266Z"
+      },
+      "editionNote": "Penguin Random House lists 320 pages for paperback ISBN 9781101967539, published February 21, 2017. The original novel was published in 2015.",
+      "websiteDisplayNotes": "Suggested via Signal · Retired: No",
+      "externalLinks": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/The_Devourers"
+        },
+        {
+          "label": "Goodreads",
+          "url": "https://www.goodreads.com/book/show/25493612"
+        },
+        {
+          "label": "Publisher page",
+          "url": "https://www.penguinrandomhouse.com/books/534499/the-devourers-by-indra-das/",
+          "public": true,
+          "publicLabel": "Publisher Site",
+          "verifiedDate": "2026-11-21",
+          "verificationNote": "Specific Penguin Random House book page confirms title, author, novel form, Lambda Literary Award claim, and 320-page paperback edition."
+        }
+      ],
+      "lastVerifiedDate": "2026-11-21"
+    },
+    {
+      "recordId": "B24",
+      "slug": "childhoods-end",
+      "title": "Childhood’s End",
+      "displayAuthor": "Arthur C. Clarke",
+      "authorLastName": "Clarke",
+      "editorCredit": null,
+      "eligibilityStatus": "Eligible",
+      "currentPoll": false,
+      "currentPollOrder": null,
+      "lastPollDate": null,
+      "lastPollVotes": null,
+      "totalPolls": null,
+      "totalVotes": null,
+      "pageCountDisplay": "256",
+      "pageCountSortKey": 256,
+      "form": "Novel",
+      "originalPublicationYear": 1953,
+      "longSynopsis": "After superior aliens arrive, they end war and poverty while humanity confronts the cost of their benevolent rule.",
+      "pollDescription": "Aliens end war while humanity questions their rule",
+      "vibe": [
+        "Grand",
+        "Philosophical",
+        "Unsettling"
+      ],
+      "themes": [
+        "First contact",
+        "Human evolution",
+        "Utopia",
+        "Autonomy",
+        "Civilization"
+      ],
+      "awards": [],
+      "sources": [
+        "https://www.penguinrandomhouseretail.com/book/?isbn=9780345444059",
+        "https://en.wikipedia.org/wiki/Childhood%27s_End"
+      ],
+      "cover": {
+        "url": "https://covers.openlibrary.org/b/isbn/9780345444059-L.jpg?default=false",
+        "sourceUrl": "https://openlibrary.org/isbn/9780345444059",
+        "status": "Verified Open Library cover image",
+        "sourceNote": "Specific Open Library ISBN cover matched to the Del Rey paperback and visually checked for title and author before repository import.",
+        "rightsNote": "Cover copyright belongs to its respective rights holders. Open Library catalog image retained with its catalog source for identification and attribution. Repository hosting does not imply a license transfer.",
+        "localPath": "/assets/book-club/covers/childhoods-end-86ed7010b1cc.jpg",
+        "sha256": "86ed7010b1cc451f62a7d15de78f2b32f9b674f93ac0873b172c49cc9fedb95e",
+        "downloadedFrom": "https://covers.openlibrary.org/b/isbn/9780345444059-L.jpg?default=false",
+        "cachedAt": "2026-11-21T20:13:23.268Z"
+      },
+      "editionNote": "Penguin Random House lists 256 pages for Del Rey paperback ISBN 9780345444059, on sale July 3, 2001. The novel was originally published in 1953; other editions vary.",
+      "websiteDisplayNotes": "Suggested via Signal · Retired: No",
+      "externalLinks": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Childhood%27s_End"
+        },
+        {
+          "label": "Goodreads",
+          "url": "https://www.goodreads.com/book/show/364217.Childhood_s_End"
+        },
+        {
+          "label": "Publisher page",
+          "url": "https://www.penguinrandomhouseretail.com/book/?isbn=9780345444059",
+          "public": true,
+          "publicLabel": "Publisher Site",
+          "verifiedDate": "2026-11-21",
+          "verificationNote": "Specific Penguin Random House Retail book page confirms title, author, novel form, original publication context, and 256-page Del Rey paperback edition."
+        }
+      ],
+      "lastVerifiedDate": "2026-11-21"
+    },
+    {
+      "recordId": "B25",
+      "slug": "the-ice-owl",
+      "title": "The Ice Owl",
+      "displayAuthor": "Carolyn Ives Gilman",
+      "authorLastName": "Gilman",
+      "editorCredit": null,
+      "eligibilityStatus": "Eligible",
+    "currentPoll": true,
+    "currentPollOrder": 2,
+      "lastPollDate": null,
+      "lastPollVotes": null,
+      "totalPolls": null,
+      "totalVotes": null,
+      "pageCountDisplay": "44",
+      "pageCountSortKey": 44,
+      "form": "Novella",
+      "originalPublicationYear": 2011,
+      "longSynopsis": "A teenager in a wandering interplanetary community seeks a tutor amid a fundamentalist revolt on a distant world.",
+      "pollDescription": "A teenager seeks a tutor during a planetary revolt",
+      "vibe": [
+        "Atmospheric",
+        "Thoughtful",
+        "Coming-of-age"
+      ],
+      "themes": [
+        "Adolescence",
+        "Family",
+        "Migration",
+        "Religion",
+        "Rebellion"
+      ],
+      "awards": [
+        {
+          "name": "Hugo Award",
+          "category": "Best Novella",
+          "status": "Nominee"
+        },
+        {
+          "name": "Nebula Award",
+          "category": "Best Novella",
+          "status": "Nominee"
+        }
+      ],
+      "sources": [
+        "https://carolynivesgilman.com/fiction/novels/",
+        "https://www.arcmanorbooks.com/author/carolyn-ives-gilman",
+        "https://www.thehugoawards.org/hugo-history/2012-hugo-awards/",
+        "https://nebulas.sfwa.org/award-year/2011/"
+      ],
+      "cover": {
+        "url": "https://covers.openlibrary.org/b/isbn/9781612421100-L.jpg?default=false",
+        "sourceUrl": "https://openlibrary.org/isbn/9781612421100",
+        "status": "Verified Open Library cover image",
+        "sourceNote": "Specific Open Library ISBN cover matched to the Phoenix Pick paperback and visually checked for title and author before repository import.",
+        "rightsNote": "Cover copyright belongs to its respective rights holders. Open Library catalog image retained with its catalog source for identification and attribution. Repository hosting does not imply a license transfer.",
+        "localPath": "/assets/book-club/covers/the-ice-owl-14a440595c0b.jpg",
+        "sha256": "14a440595c0b490994f6ce5cdec82b8b6228619e00a5820ee1295d4a93b1190c",
+        "downloadedFrom": "https://covers.openlibrary.org/b/isbn/9781612421100-L.jpg?default=false",
+        "cachedAt": "2026-11-21T20:13:23.269Z"
+      },
+      "editionNote": "Foyles lists 44 pages for Phoenix Pick paperback ISBN 9781612421100. Carolyn Ives Gilman identifies the work as a 2012 novella; it first appeared in the November/December 2011 issue of The Magazine of Fantasy & Science Fiction.",
+      "websiteDisplayNotes": "Suggested via Signal · Retired: No",
+      "externalLinks": [
+        {
+          "label": "Goodreads",
+          "url": "https://www.goodreads.com/book/show/15896513-the-ice-owl"
+        },
+        {
+          "label": "Official author page",
+          "url": "https://carolynivesgilman.com/fiction/novels/",
+          "public": true,
+          "publicLabel": "Author Site",
+          "verifiedDate": "2026-11-21",
+          "verificationNote": "Carolyn Ives Gilman’s official fiction page identifies The Ice Owl as a novella from Arc Manor Publishers."
+        }
+      ],
+      "lastVerifiedDate": "2026-11-21"
+    },
+    {
+      "recordId": "B26",
+      "slug": "the-machine-stops",
+      "title": "The Machine Stops",
+      "displayAuthor": "E. M. Forster",
+      "authorLastName": "Forster",
+      "editorCredit": null,
+      "eligibilityStatus": "Eligible",
+    "currentPoll": true,
+    "currentPollOrder": 1,
+      "lastPollDate": null,
+      "lastPollVotes": null,
+      "totalPolls": null,
+      "totalVotes": null,
+      "pageCountDisplay": "34",
+      "pageCountSortKey": 34,
+      "form": "Short Story",
+      "originalPublicationYear": 1909,
+      "longSynopsis": "In an underground society supplied by a global Machine, a few people begin to question the life it controls.",
+      "pollDescription": "An underground society depends on a global machine",
+      "vibe": [
+        "Prescient",
+        "Dystopian",
+        "Claustrophobic"
+      ],
+      "themes": [
+        "Technology",
+        "Dependence",
+        "Isolation",
+        "Authority",
+        "Resistance"
+      ],
+      "awards": [],
+      "sources": [
+        "https://www.simonandschuster.com/books/The-Machine-Stops/E-M-Forster/9781681460277",
+        "https://en.wikipedia.org/wiki/The_Machine_Stops"
+      ],
+      "cover": {
+        "url": "https://d28hgpri8am2if.cloudfront.net/book_images/onix/cvr9781681460277/the-machine-stops-9781681460277_hr.jpg",
+        "sourceUrl": "https://www.simonandschuster.com/books/The-Machine-Stops/E-M-Forster/9781681460277",
+        "status": "Verified publisher cover image",
+        "sourceNote": "Official Start Classics/Simon & Schuster cover image for ISBN 9781681460277; title and author visually checked before repository import.",
+        "rightsNote": "Cover copyright belongs to its respective rights holders. Publisher product image retained with its original source for identification and attribution. Repository hosting does not imply a license transfer.",
+        "localPath": "/assets/book-club/covers/the-machine-stops-e8134a89d978.jpg",
+        "sha256": "e8134a89d978c86f744d8864fca40fcfd1c25853d8945739a4301b747ac7880e",
+        "downloadedFrom": "https://d28hgpri8am2if.cloudfront.net/book_images/onix/cvr9781681460277/the-machine-stops-9781681460277_hr.jpg",
+        "cachedAt": "2026-11-21T20:13:23.271Z"
+      },
+      "editionNote": "Simon & Schuster lists 34 pages for the Start Classics ebook ISBN 9781681460277. The work is a standalone science-fiction short story first published in 1909; other collected or illustrated editions vary.",
+      "websiteDisplayNotes": "Suggested via Signal · Retired: No",
+      "externalLinks": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/The_Machine_Stops"
+        },
+        {
+          "label": "Goodreads",
+          "url": "https://www.goodreads.com/book/show/53018859-the-machine-stops"
+        },
+        {
+          "label": "Publisher page",
+          "url": "https://www.simonandschuster.com/books/The-Machine-Stops/E-M-Forster/9781681460277",
+          "public": true,
+          "publicLabel": "Publisher Site",
+          "verifiedDate": "2026-11-21",
+          "verificationNote": "Specific Simon & Schuster book page confirms title, author, standalone short-story form, and 34-page Start Classics ebook edition."
+        }
+      ],
+      "lastVerifiedDate": "2026-11-21"
     }
   ]
 }
