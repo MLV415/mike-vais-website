@@ -1,5 +1,10 @@
 # Sci-Fi Book Club change log
 
+## 2026-11-23 — Published January Short poll
+
+- Published the reviewed January 15, 2027 Current Poll, researched backlog records, repository-hosted covers, generated pages, and saved workflow documentation to `main` in commit `5d149256ffa538c91661a39796628c28f0d63af0`.
+- Verified the live Current Poll page at https://mike-vais.pages.dev/book-club/ shows the January date and the eight Short poll books. No poll results or votes have been recorded.
+
 ## 2026-11-22 — Meetup planning by length band
 
 - Saved the recurring planning rule that Short books may be selected two or three at a time to reach roughly 200 combined pages for one meetup, Medium polls select one book for one meetup, and Long selections are scheduled across multiple explicit third-Friday meetup dates.

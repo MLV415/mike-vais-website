@@ -10,9 +10,9 @@ The page-count bands now describe the meetup plan as well as the poll grouping: 
 
 Signal polls support at most 10 entries. For poll planning, count currently eligible records by page-count band: Short is under 200 pages, Medium is 200–399 pages, and Long is 400 pages or more. The current canonical counts are Short 8, Medium 10, and Long 2. No category currently exceeds the limit. If a category exceeds 10, warn the user and decide the solution together for that poll rather than silently trimming or splitting it.
 
-## Short Current Poll preparation (unpublished, November 21, 2026)
+## Short Current Poll publication (November 23, 2026)
 
-The January 15, 2027 Current Poll now contains the eight currently eligible Short books in ascending page-count order, with title A–Z as the tie-breaker: B26, B25, B01, B02, B22, B21, B05, and B06. The shared formatter generated eight complete Signal options in the same order, plus a poll title and follow-up message in `docs/book-club-signal-options.md`. No poll posting, publication, or votes have been recorded. The user must review the unpublished Current Poll preview and the copyable options before posting or publishing.
+The January 15, 2027 Current Poll contains the eight currently eligible Short books in ascending page-count order, with title A–Z as the tie-breaker: B26, B25, B01, B02, B22, B21, B05, and B06. The shared formatter generated eight complete Signal options in the same order, plus a poll title and follow-up message in `docs/book-club-signal-options.md`. The reviewed update was published to `main` in commit `5d149256ffa538c91661a39796628c28f0d63af0` and verified live at `https://mike-vais.pages.dev/book-club/` on November 23, 2026. No poll results or votes have been recorded.
 
 ## Signal transcript import checkpoint (received November 21, 2026)
 
