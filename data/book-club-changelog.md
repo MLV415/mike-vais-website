@@ -1,5 +1,12 @@
 # Sci-Fi Book Club change log
 
+## 2026-12-09 — Publish backlog and Current Poll update
+
+- Published the reviewed local changes to `main` in commit `8d02562f2d92722d74698bdc579caca7197bca86`.
+- The live Current Poll page returned HTTP 200 and includes the no-active-poll Next poll panel with the Length, Starts, and For rows; the three labels use the panel-title white while links remain light blue.
+
+Task-specific handoff preference: the Signal pin message should include the public Meetup Group, Reading List, Current Poll, and Book Backlog links, with no admin link.
+
 ## 2026-12-09 — Keep selected books out of the public backlog (unpublished)
 
 - Corrected the poll-closing workflow so books selected for a Reading List meetup are marked `Excluded` in canonical data after they are promoted from a poll; this removes them from the public backlog without deleting their canonical/admin records or changing their poll history, covers, links, or Reading List cards.

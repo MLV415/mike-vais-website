@@ -2,6 +2,12 @@
 
 Updated: 2026-12-09 (America/Los_Angeles)
 
+## Publication confirmation — December 9, 2026
+
+The reviewed book-club update was published to `main` in commit `8d02562f2d92722d74698bdc579caca7197bca86`. It includes the backlog reconciliation, Tuf Voyaging record, no-active-poll context, and the Current Poll label color refinement. The live Current Poll page returned HTTP 200 and contains the released Next poll panel with Length, Starts, and For rows. No further user action is needed for this release.
+
+Task-specific Signal pin request: provide a simple message containing the public Meetup Group, Reading List, Current Poll, and Book Backlog links, and omit the unlinked admin page.
+
 ## December 9, 2026 — Backlog reconciliation and next-update automation
 
 The user identified a workflow defect: books selected in a closed poll and moved to the Reading List must leave the public Book Backlog, while their canonical/admin records, poll history, covers, links, and Reading List entries remain preserved. This recurring rule is now saved in AGENTS.md and docs/book-club-data-workflow.md. B22 The Employees and B26 The Machine Stops are now `Excluded` for public backlog filtering, with their January 15, 2027 Reading List records unchanged.
