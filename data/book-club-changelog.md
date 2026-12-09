@@ -4,6 +4,7 @@
 
 - The user approved publication of the reviewed local set, including the closed January poll reconciliation, Tuf Voyaging backlog record, no-active-poll context, generated pages, and saved documentation.
 - Saved the final Signal results message with the next-poll timing after the December 18 meetup. Saved the user's one-off optional travel note separately; it is not public site data or a recurring instruction.
+- Published to `main` in commit `6af00a6c8a0134ad8451b7dec0317c1361222996` and verified the live Current Poll, Reading List, Book Backlog, and Admin routes returned HTTP 200. The live Current Poll copy was checked for the no-active-poll message, Medium band, December 18 start timing, and backlog link.
 
 ## 2026-12-09 — Improve no-active-poll context (unpublished)
 

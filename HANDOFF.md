@@ -6,6 +6,8 @@ Updated: 2026-12-04 (America/Los_Angeles)
 
 The user approved publication of the reviewed Current Poll no-active-poll update. The January 15, 2027 poll was closed on Friday, December 4, 2026. The Employees is the primary read and The Machine Stops is the optional companion, with 5 votes each. The user expects to miss the December 18, 2026 meetup because of holiday travel; this is one-off messaging context, not public site data or a recurring workflow rule.
 
+Published to `main` in commit `6af00a6c8a0134ad8451b7dec0317c1361222996` on December 9, 2026. The live Current Poll, Reading List, Book Backlog, and Admin routes returned HTTP 200 and the live Current Poll content was verified.
+
 The closing results message and a separate optional travel note are saved in `docs/book-club-signal-options.md`. The user will post them in Signal; the assistant does not send messages.
 
 ## Current Poll no-active-poll context mockup (December 9, 2026)
