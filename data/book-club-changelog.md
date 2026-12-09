@@ -1,5 +1,25 @@
 # Sci-Fi Book Club change log
 
+## 2026-12-09 — Keep selected books out of the public backlog (unpublished)
+
+- Corrected the poll-closing workflow so books selected for a Reading List meetup are marked `Excluded` in canonical data after they are promoted from a poll; this removes them from the public backlog without deleting their canonical/admin records or changing their poll history, covers, links, or Reading List cards.
+- Applied the correction to B22 *The Employees* and B26 *The Machine Stops*, both selected for the January 15, 2027 meetup. B26 remains explicitly optional.
+- Saved this as a recurring workflow rule in AGENTS.md and docs/book-club-data-workflow.md. The update remains unpublished until the required local preview review is complete.
+
+## 2026-12-09 — Make the no-active-poll message scannable (unpublished)
+
+- Replaced the single upper paragraph with a third compact framed panel containing labeled rows for poll length, meetup date, and poll start timing.
+- Preserved the existing Signal suggestion and Book Backlog panels below it. This is a local preview-only design change pending review.
+- Revised the panel to the user's exact order and wording: Length, Starts, For; “After December 18th, 2026” is shown without the extra explanatory clause.
+- Set the Length, Starts, and For labels to the panel-title white while preserving light-blue link styling.
+
+The user explicitly authorized publication without another preview pass for this already-reviewed refinement. This is task-specific and does not supersede the recurring preview-before-publication rule.
+
+## 2026-12-09 — Schedule recurring post-meetup preview updates
+
+- Saved the user's revised request for a recurring update on the Sunday immediately after each third-Friday meetup, beginning December 20, 2026: reconcile the Reading List in local preview-only mode, do not publish, and prompt for a new Signal transcript so suggestions from during or after the meetup can be included in the next poll and backlog update.
+- This task is separate from the recurring second-Friday poll-start reminder. Because the Sunday after a third-Friday meetup can be the third or fourth Sunday, the scheduler checks both monthly candidate Sundays and stays quiet unless the previous Friday was the club's third-Friday meetup. The scheduler card uses a 9:00 AM America/Los_Angeles start and still requires the app's confirmation step to become active.
+
 ## 2026-12-09 — Publish reviewed poll closure and Current Poll placeholder
 
 - The user approved publication of the reviewed local set, including the closed January poll reconciliation, Tuf Voyaging backlog record, no-active-poll context, generated pages, and saved documentation.

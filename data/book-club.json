@@ -1596,7 +1596,7 @@
       "displayAuthor": "Olga Ravn",
       "authorLastName": "Ravn",
       "editorCredit": null,
-      "eligibilityStatus": "Eligible",
+    "eligibilityStatus": "Excluded",
       "currentPoll": false,
       "currentPollOrder": null,
       "lastPollDate": "2026-11-23",
@@ -1649,7 +1649,7 @@
         "cachedAt": "2026-11-21T20:13:23.265Z"
       },
       "editionNote": "New Directions lists 144 pages for paperback ISBN 9780811234825. The English translation is by Martin Aitken; the original Danish publication was in 2018.",
-      "websiteDisplayNotes": "Suggested via Signal · Retired: No",
+    "websiteDisplayNotes": "Up next January 2027 · primary selection for January 15, 2027 meetup · Retired: No",
       "readingFeed": {
         "state": "up-next",
         "month": "January 2027",
@@ -1910,7 +1910,7 @@
       "displayAuthor": "E. M. Forster",
       "authorLastName": "Forster",
       "editorCredit": null,
-      "eligibilityStatus": "Eligible",
+    "eligibilityStatus": "Excluded",
       "currentPoll": false,
       "currentPollOrder": null,
       "lastPollDate": "2026-11-23",
@@ -1952,7 +1952,7 @@
         "cachedAt": "2026-11-21T20:13:23.271Z"
       },
       "editionNote": "Simon & Schuster lists 34 pages for the Start Classics ebook ISBN 9781681460277. The work is a standalone science-fiction short story first published in 1909; other collected or illustrated editions vary.",
-      "websiteDisplayNotes": "Suggested via Signal · Retired: No",
+    "websiteDisplayNotes": "Up next January 2027 · optional selection for January 15, 2027 meetup · Retired: No",
       "readingFeed": {
         "state": "up-next",
         "month": "January 2027",

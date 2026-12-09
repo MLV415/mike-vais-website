@@ -1,6 +1,22 @@
 # Sci-fi Book Club handoff
 
-Updated: 2026-12-04 (America/Los_Angeles)
+Updated: 2026-12-09 (America/Los_Angeles)
+
+## December 9, 2026 — Backlog reconciliation and next-update automation
+
+The user identified a workflow defect: books selected in a closed poll and moved to the Reading List must leave the public Book Backlog, while their canonical/admin records, poll history, covers, links, and Reading List entries remain preserved. This recurring rule is now saved in AGENTS.md and docs/book-club-data-workflow.md. B22 The Employees and B26 The Machine Stops are now `Excluded` for public backlog filtering, with their January 15, 2027 Reading List records unchanged.
+
+The user requested a recurring automation for the Sunday immediately after each third-Friday meetup, beginning December 20, 2026: update the Reading List locally in preview-only mode, do not publish, and prompt for a new Signal transcript so suggestions from during or after the meetup can be reconciled into the next poll and backlog. This is separate from the recurring second-Friday poll-start reminder. The automation must stay in this existing Local chat and must not create a new chat or publish changes. Because the Sunday after a third-Friday meetup can be the third or fourth Sunday, the scheduler checks both monthly candidate Sundays and stays quiet unless the previous Friday was the club's third-Friday meetup. The scheduler card was prepared with a 9:00 AM America/Los_Angeles start and still requires the app's confirmation step to become active.
+
+## December 9, 2026 — Current Poll placeholder redesign
+
+Task-specific design instruction: keep the no-active-poll heading and the two existing Signal/backlog panels, but present the three explanatory data points in their own compact framed panel with labeled rows for poll length, meetup date, and start timing. This is a local preview-only website change and does not authorize publication.
+
+The user's exact preferred row order and wording are now: Next poll; Length: Medium books (200–399 pages); Starts: After December 18th, 2026; For: February 19th, 2027 meetup. The local preview has been updated accordingly and remains unpublished.
+
+The three summary labels, Length, Starts, and For, use the same white as the panel title; links remain light blue. This is a local preview-only styling adjustment and does not authorize publication.
+
+The user then explicitly authorized publication without another preview pass. This is a one-off release instruction for the already-reviewed Current Poll refinement; it does not change the recurring preview-before-publication rule.
 
 ## Publication and Signal handoff (December 9, 2026)
 

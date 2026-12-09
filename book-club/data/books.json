@@ -709,62 +709,6 @@
       ]
     },
     {
-      "recordId": "B22",
-      "slug": "the-employees",
-      "title": "The Employees",
-      "displayAuthor": "Olga Ravn",
-      "currentPoll": false,
-      "currentPollOrder": null,
-      "pageCountDisplay": "144",
-      "pageCountSortKey": 144,
-      "form": "Novel",
-      "originalPublicationYear": 2018,
-      "longSynopsis": "Human and humanoid crew members give testimony aboard a starship after strange objects alter their relationship to work and embodiment.",
-      "vibe": [
-        "Strange",
-        "Dystopian",
-        "Literary"
-      ],
-      "themes": [
-        "Labor",
-        "Humanity",
-        "Transhumanism",
-        "Corporate power",
-        "Alienation"
-      ],
-      "awards": [
-        {
-          "name": "International Booker Prize",
-          "category": "Translated Literature",
-          "status": "Shortlist"
-        },
-        {
-          "name": "Ursula K. Le Guin Prize",
-          "category": "Fiction",
-          "status": "Shortlist"
-        }
-      ],
-      "cover": {
-        "url": "/assets/book-club/covers/the-employees-f99b3429a61d.avif",
-        "sourceUrl": "https://www.ndbooks.com/book/the-employees/",
-        "rightsNote": "Cover copyright belongs to its respective rights holders. Publisher product image retained with its original source for identification and attribution. Repository hosting does not imply a license transfer."
-      },
-      "externalLinks": [
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/The_Employees"
-        },
-        {
-          "label": "Goodreads",
-          "url": "https://www.goodreads.com/book/show/53780642"
-        },
-        {
-          "label": "Publisher Site",
-          "url": "https://www.ndbooks.com/book/the-employees/"
-        }
-      ]
-    },
-    {
       "recordId": "B23",
       "slug": "the-devourers",
       "title": "The Devourers",
@@ -909,51 +853,6 @@
         {
           "label": "Author Site",
           "url": "https://carolynivesgilman.com/fiction/novels/"
-        }
-      ]
-    },
-    {
-      "recordId": "B26",
-      "slug": "the-machine-stops",
-      "title": "The Machine Stops",
-      "displayAuthor": "E. M. Forster",
-      "currentPoll": false,
-      "currentPollOrder": null,
-      "pageCountDisplay": "34",
-      "pageCountSortKey": 34,
-      "form": "Short Story",
-      "originalPublicationYear": 1909,
-      "longSynopsis": "In an underground society supplied by a global Machine, a few people begin to question the life it controls.",
-      "vibe": [
-        "Prescient",
-        "Dystopian",
-        "Claustrophobic"
-      ],
-      "themes": [
-        "Technology",
-        "Dependence",
-        "Isolation",
-        "Authority",
-        "Resistance"
-      ],
-      "awards": [],
-      "cover": {
-        "url": "/assets/book-club/covers/the-machine-stops-e8134a89d978.jpg",
-        "sourceUrl": "https://www.simonandschuster.com/books/The-Machine-Stops/E-M-Forster/9781681460277",
-        "rightsNote": "Cover copyright belongs to its respective rights holders. Publisher product image retained with its original source for identification and attribution. Repository hosting does not imply a license transfer."
-      },
-      "externalLinks": [
-        {
-          "label": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/The_Machine_Stops"
-        },
-        {
-          "label": "Goodreads",
-          "url": "https://www.goodreads.com/book/show/53018859-the-machine-stops"
-        },
-        {
-          "label": "Publisher Site",
-          "url": "https://www.simonandschuster.com/books/The-Machine-Stops/E-M-Forster/9781681460277"
         }
       ]
     },
