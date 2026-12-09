@@ -778,9 +778,16 @@ h3 { font-size: clamp(1.25rem, 2vw, 1.75rem); }
 .current-poll-date { display: flex; align-items: baseline; gap: 10px; margin: 26px auto 0; padding: 13px 16px; border: 1px solid var(--book-line); border-left: 3px solid #e5b55d; border-radius: 10px; background: rgba(18, 38, 58, 0.72); }
 .current-poll-date .book-club-label { color: #e5b55d; }
 .current-poll-date strong { color: var(--book-ink); font-size: 0.95rem; font-weight: 700; }
-.poll-placeholder { margin-top: 28px; padding: 52px 20px 86px; border-top: 1px solid var(--book-line); color: var(--book-muted); text-align: center; }
+.poll-placeholder { margin-top: 28px; padding: 34px clamp(20px, 5vw, 56px); border: 1px solid var(--book-line); border-top: 4px solid #e5b55d; border-radius: 14px; background: linear-gradient(145deg, rgba(18, 38, 58, 0.98), rgba(13, 27, 43, 0.98)); color: var(--book-muted); }
+.poll-placeholder-copy { max-width: 780px; margin: 0 auto; }
 .poll-placeholder h2 { margin: 0; color: var(--book-ink); font-family: Georgia, serif; font-size: 1.35rem; font-weight: 500; }
-.poll-placeholder p { margin: 10px 0 0; font-size: 0.9rem; }
+.poll-placeholder-copy > p { max-width: 62ch; margin: 10px 0 0; font-size: 0.95rem; line-height: 1.6; }
+.poll-placeholder a { color: #8debf4; font-weight: 700; text-decoration: underline; text-decoration-color: rgba(141, 235, 244, 0.45); text-underline-offset: 3px; }
+.poll-placeholder a:hover, .poll-placeholder a:focus-visible { color: #d2fbff; text-decoration-color: currentColor; }
+.poll-placeholder-actions { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-top: 24px; }
+.poll-placeholder-action { min-width: 0; padding: 15px 16px; border: 1px solid rgba(103, 230, 244, 0.22); border-radius: 10px; background: rgba(13, 27, 43, 0.72); }
+.poll-placeholder-action p { margin: 0; font-size: 0.9rem; line-height: 1.55; }
+.poll-placeholder-action strong { color: var(--book-ink); }
 .reading-feature-grid { display: grid; grid-template-columns: 1fr; gap: 16px; }
 .reading-feature { min-width: 0; padding: 20px; border: 1px solid rgba(103, 230, 244, 0.28); border-top-width: 5px; border-radius: 14px; background: linear-gradient(145deg, rgba(18, 38, 58, 0.98), rgba(13, 27, 43, 0.98)); box-shadow: 0 14px 30px rgba(0, 0, 0, 0.2), inset 0 1px rgba(255, 255, 255, 0.06); }
 .reading-feature.current { border-top-color: #ee9288; }
@@ -852,6 +859,8 @@ h3 { font-size: clamp(1.25rem, 2vw, 1.75rem); }
 
 @media (max-width: 480px) {
   .current-poll-date { align-items: flex-start; flex-direction: column; gap: 3px; margin-top: 20px; }
+  .poll-placeholder { padding: 28px 16px; }
+  .poll-placeholder-actions { grid-template-columns: 1fr; gap: 10px; margin-top: 20px; }
   .reading-feed-page { padding-top: 24px; }
   .reading-feature { padding: 14px; }
   .reading-current-card { padding: 10px; }

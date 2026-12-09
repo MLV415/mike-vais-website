@@ -206,7 +206,7 @@ function sortControl(id = "sort-books") {
 }
 
 function currentPollPlaceholder() {
-  return `<main><h1 class="visually-hidden" id="current-poll-heading">Current Poll</h1><p class="current-poll-date book-club-shell"><span class="book-club-label">NEXT POLL DATE</span><strong>${escapeHtml(currentPollDateLabel)}</strong></p><section class="poll-placeholder book-club-shell" aria-labelledby="poll-placeholder-heading"><h2 id="poll-placeholder-heading">No books selected yet</h2><p>The January poll options will appear here when they are ready.</p></section></main>`;
+  return `<main><h1 class="visually-hidden" id="current-poll-heading">Current Poll</h1><section class="poll-placeholder book-club-shell" aria-labelledby="poll-placeholder-heading"><div class="poll-placeholder-copy"><h2 id="poll-placeholder-heading">No active poll</h2><p>The next poll will be for Medium books (200–399 pages) and will choose one book for the ${escapeHtml(currentPollDateLabel)} meetup. We’ll start it after the December 18th, 2026 meetup so suggestions from that discussion can still be included.</p><div class="poll-placeholder-actions"><div class="poll-placeholder-action"><p><strong>Have a book suggestion?</strong> Share it in the <a href="${signalUrl}" target="_blank" rel="noopener noreferrer">Signal chat</a> if you’d like it considered.</p></div><div class="poll-placeholder-action"><p><strong>Looking for previous suggestions?</strong> <a href="/book-club/backlog/">Browse the Book Backlog</a>.</p></div></div></div></section></main>`;
 }
 
 function localNav(active) {

@@ -220,10 +220,16 @@ try {
 
   const current = await newPage({ viewport: { width: 390, height: 1200 } });
   await current.goto(`${origin}/book-club/`, { waitUntil: "networkidle", timeout: 45000 });
-  const currentPollLabel = await current.locator(".current-poll-date .book-club-label").innerText();
-  assert(currentPollLabel === (currentBooks.length ? "VOTING FOR" : "NEXT POLL DATE"), "current poll date label is incorrect");
-  assert(await current.locator(".current-poll-date strong").innerText() === currentPollDateLabel, "current poll date is missing or incorrect");
-  assert(currentBooks.length ? await current.locator(".book-card").count() === currentBooks.length && await current.locator(".poll-placeholder").count() === 0 : await current.locator(".book-card").count() === 0 && await current.locator(".poll-placeholder").count() === 1, "current poll card/placeholder state is incorrect");
+  if (currentBooks.length) {
+    const currentPollLabel = await current.locator(".current-poll-date .book-club-label").innerText();
+    assert(currentPollLabel === "VOTING FOR", "current poll date label is incorrect");
+    assert(await current.locator(".current-poll-date strong").innerText() === currentPollDateLabel, "current poll date is missing or incorrect");
+    assert(await current.locator(".book-card").count() === currentBooks.length && await current.locator(".poll-placeholder").count() === 0, "current poll card/placeholder state is incorrect");
+  } else {
+    assert(await current.locator(".current-poll-date").count() === 0, "no-books-yet placeholder should not repeat the meetup date");
+    assert(await current.locator(".book-card").count() === 0 && await current.locator(".poll-placeholder").count() === 1, "current poll card/placeholder state is incorrect");
+    assert((await current.locator(".poll-placeholder").innerText()).includes("Medium books (200–399 pages)") && (await current.locator(".poll-placeholder").innerText()).includes("December 18th, 2026"), "no-books-yet context is incomplete");
+  }
   assert((await current.locator(".book-club-nav-signal").innerText()).replace(/\s+/g, " ").trim() === "Vote in Signal", "current poll Signal action contains extra copy");
   assert(await current.locator(".book-club-nav-signal").getAttribute("href") === "https://signal.group/#CjQKIELXnb1Dqzb2Ppp_IIz49Ac4_aBG58FFr5jJnIgpLTytEhBtemm4UenXg4IaGaqJDYSX", "current poll Signal URL is incorrect");
   assert(await current.locator(".book-club-nav-meetup").getAttribute("href") === "https://www.meetup.com/cosmic-chapter-chat-santa-cruzs-sci-fi-book-club/", "current poll Meetup URL is incorrect");

@@ -1,72 +1,24 @@
-# Next poll: January 15, 2027
+# Next poll: February 19, 2027
 
-Unpublished preview draft. Includes all eight currently eligible Short books under 200 pages. Every option below is generated using the shared Signal formatter and fits the 100-character limit. Poll posting and votes have not been recorded.
+The January 15, 2027 Short poll is closed. No books have been selected for the February poll yet.
 
-## Poll title
-
-```text
-Vote for Jan 15th meetup! These are short books (under 200 pages)
-```
-
-## Options
-
-B26 · 91/100 characters
+## Closing message
 
 ```text
-The Machine Stops - Forster | An underground society depends on a global machine | 34 pages
+Our poll for January 15th meetup is closed. The winners, with 5 votes each:
+"The Employees"
+"The Machine Stops"
+
+The Employees is the primary read and The Machine Stops is optional.
+
+I'll start the next poll for February 19th meetup after the December 18th meetup. Drop your book suggestions here in the chat 🚀
 ```
 
-B25 · 84/100 characters
+The current poll page is now a no-books-yet placeholder for February 19, 2027. The poll options will be generated after the next set of suggestions is selected.
+
+## Optional travel note
 
 ```text
-The Ice Owl - Gilman | A teenager seeks a tutor during a planetary revolt | 44 pages
+I’ll miss the December 18th meetup because of holiday travel. That’s my third missed meeting.
 ```
-
-B01 · 95/100 characters
-
-```text
-Seven Views of Olduvai Gorge - Resnick | Aliens reconstruct humanity’s rise and fall | 50 pages
-```
-
-B02 · 94/100 characters
-
-```text
-Binti - Okorafor | A gifted student leaves Earth for university and faces conflict | 104 pages
-```
-
-B22 · 86/100 characters
-
-```text
-The Employees - Ravn | A starship crew rethinks work, bodies, and humanity | 144 pages
-```
-
-B21 · 94/100 characters
-
-```text
-On the Calculation of Volume (Book I) - Balle | A rare-book dealer repeats one day | 160 pages
-```
-
-B05 · 98/100 characters
-
-```text
-Lesser Known Monsters of the 21st Century - Fu | Uncanny stories reshape ordinary life | 184 pages
-```
-
-B06 · 91/100 characters
-
-```text
-Camp Concentration - Disch | Prisoners undergo a lethal intelligence experiment | 192 pages
-```
-
-## Follow-up message (after this update is published)
-
-```text
-The poll options have to be short, so I’ve put more information about each book, including summaries, themes, page counts, and links to learn more, on our current poll page:
-
-https://mike-vais.pages.dev/book-club/
-
-Take a look if you’d like more detail before voting
-```
-
-The follow-up above is ready to post after the Current Poll page is published. Poll date: January 15, 2027.
 

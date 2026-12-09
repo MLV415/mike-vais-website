@@ -1,13 +1,13 @@
 {
-  "dataVersion": "2026-11-21",
+  "dataVersion": "2026-12-04",
   "books": [
     {
       "recordId": "B01",
       "slug": "seven-views-of-olduvai-gorge",
       "title": "Seven Views of Olduvai Gorge",
       "displayAuthor": "Mike Resnick",
-      "currentPoll": true,
-      "currentPollOrder": 3,
+      "currentPoll": false,
+      "currentPollOrder": null,
       "pageCountDisplay": "50",
       "pageCountSortKey": 50,
       "form": "Novella",
@@ -56,8 +56,8 @@
       "slug": "binti",
       "title": "Binti",
       "displayAuthor": "Nnedi Okorafor",
-      "currentPoll": true,
-      "currentPollOrder": 4,
+      "currentPoll": false,
+      "currentPollOrder": null,
       "pageCountDisplay": "104",
       "pageCountSortKey": 104,
       "form": "Novella",
@@ -111,8 +111,8 @@
       "slug": "lesser-known-monsters-of-the-21st-century",
       "title": "Lesser Known Monsters of the 21st Century",
       "displayAuthor": "Kim Fu",
-      "currentPoll": true,
-      "currentPollOrder": 7,
+      "currentPoll": false,
+      "currentPollOrder": null,
       "pageCountDisplay": "184",
       "pageCountSortKey": 184,
       "form": "Short Story Collection",
@@ -155,8 +155,8 @@
       "slug": "camp-concentration",
       "title": "Camp Concentration",
       "displayAuthor": "Thomas M. Disch",
-      "currentPoll": true,
-      "currentPollOrder": 8,
+      "currentPoll": false,
+      "currentPollOrder": null,
       "pageCountDisplay": "192",
       "pageCountSortKey": 192,
       "form": "Novel",
@@ -657,8 +657,8 @@
       "slug": "on-the-calculation-of-volume-book-i",
       "title": "On the Calculation of Volume (Book I)",
       "displayAuthor": "Solvej Balle",
-      "currentPoll": true,
-      "currentPollOrder": 6,
+      "currentPoll": false,
+      "currentPollOrder": null,
       "pageCountDisplay": "160",
       "pageCountSortKey": 160,
       "form": "Novel",
@@ -713,8 +713,8 @@
       "slug": "the-employees",
       "title": "The Employees",
       "displayAuthor": "Olga Ravn",
-      "currentPoll": true,
-      "currentPollOrder": 5,
+      "currentPoll": false,
+      "currentPollOrder": null,
       "pageCountDisplay": "144",
       "pageCountSortKey": 144,
       "form": "Novel",
@@ -865,8 +865,8 @@
       "slug": "the-ice-owl",
       "title": "The Ice Owl",
       "displayAuthor": "Carolyn Ives Gilman",
-      "currentPoll": true,
-      "currentPollOrder": 2,
+      "currentPoll": false,
+      "currentPollOrder": null,
       "pageCountDisplay": "44",
       "pageCountSortKey": 44,
       "form": "Novella",
@@ -917,8 +917,8 @@
       "slug": "the-machine-stops",
       "title": "The Machine Stops",
       "displayAuthor": "E. M. Forster",
-      "currentPoll": true,
-      "currentPollOrder": 1,
+      "currentPoll": false,
+      "currentPollOrder": null,
       "pageCountDisplay": "34",
       "pageCountSortKey": 34,
       "form": "Short Story",
@@ -954,6 +954,50 @@
         {
           "label": "Publisher Site",
           "url": "https://www.simonandschuster.com/books/The-Machine-Stops/E-M-Forster/9781681460277"
+        }
+      ]
+    },
+    {
+      "recordId": "B27",
+      "slug": "tuf-voyaging",
+      "title": "Tuf Voyaging",
+      "displayAuthor": "George R. R. Martin",
+      "currentPoll": false,
+      "currentPollOrder": null,
+      "pageCountDisplay": "448",
+      "pageCountSortKey": 448,
+      "form": "Novel",
+      "originalPublicationYear": 1986,
+      "longSynopsis": "A space trader takes command of a powerful seedship and tackles ecological crises on worlds settled by humanity.",
+      "vibe": [
+        "Adventurous",
+        "Eccentric",
+        "Satirical"
+      ],
+      "themes": [
+        "Ecological engineering",
+        "Colonization",
+        "Power",
+        "Humanity"
+      ],
+      "awards": [],
+      "cover": {
+        "url": "/assets/book-club/covers/tuf-voyaging-00acc777d8f2.avif",
+        "sourceUrl": "https://store.gollancz.co.uk/products/tuf-voyaging",
+        "rightsNote": "Cover copyright belongs to its respective rights holders. Publisher product image retained with its original source for identification and attribution. Repository hosting does not imply a license transfer."
+      },
+      "externalLinks": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Tuf_Voyaging"
+        },
+        {
+          "label": "Goodreads",
+          "url": "https://www.goodreads.com/book/show/13505"
+        },
+        {
+          "label": "Publisher Site",
+          "url": "https://store.gollancz.co.uk/products/tuf-voyaging"
         }
       ]
     }

@@ -1,5 +1,26 @@
 # Sci-Fi Book Club change log
 
+## 2026-12-09 — Publish reviewed poll closure and Current Poll placeholder
+
+- The user approved publication of the reviewed local set, including the closed January poll reconciliation, Tuf Voyaging backlog record, no-active-poll context, generated pages, and saved documentation.
+- Saved the final Signal results message with the next-poll timing after the December 18 meetup. Saved the user's one-off optional travel note separately; it is not public site data or a recurring instruction.
+
+## 2026-12-09 — Improve no-active-poll context (unpublished)
+
+- Simplified the Current Poll no-active-poll state by removing the redundant date banner. The remaining message identifies a task-specific Medium poll (200–399 pages, one book) for the February 19, 2027 meetup and says it will start after the December 18 meetup so discussion suggestions can still be included.
+- Added a direct Signal chat suggestion prompt and a Book Backlog link for previous suggestions.
+- Preserved all canonical book data, the explicit schedule, current no-books-yet state, and unrelated pages. This is a local preview-only refinement pending review.
+
+## 2026-12-04 — Closed January Short poll and added Tuf Voyaging (unpublished)
+
+- Reconciled the January 15, 2027 Short poll after closure: The Employees and The Machine Stops tied with 5 votes each. The Employees is the primary read and The Machine Stops is the optional companion; both are scheduled together for the January 15 meetup.
+- Recorded the final poll history for B22 and B26, cleared the current-poll selection, and moved the Current Poll placeholder to the next third-Friday meetup, February 19, 2027. The placeholder copy now derives its month label from the canonical date.
+- Added genuinely new suggestion B27, Tuf Voyaging by George R. R. Martin, using the Gollancz paperback ISBN 9780575118676 at 448 pages. Added source-backed synopsis, metadata, Wikipedia/Goodreads links, a specific Publisher Site link, and a repository-hosted cover with retrieval metadata and checksum.
+- The Ice Owl was reconciled as the existing B25 duplicate. Beggars in Spain, The Hemingway Hoax, and Balefire discussion were not imported as new book records.
+- Recorded the pasted Signal checkpoint as November 30, 2026 at 12:20 PM with timezone unavailable; processing date is December 4, 2026, America/Los_Angeles. After the user's closure confirmation, all eight displayed counts were recorded as final poll history: 5, 2, 3, 4, 5, 2, 3, and 1 in the poll's displayed order.
+- Current eligible planning counts are Short 8, Medium 10, and Long 3. No category exceeds the 10-entry Signal limit.
+- Regenerated the Current Poll, Reading List, Book Backlog, Admin, and public data outputs. The closing Signal message is saved in `docs/book-club-signal-options.md`. This remains unpublished pending review.
+
 ## 2026-11-23 — Published January Short poll
 
 - Published the reviewed January 15, 2027 Current Poll, researched backlog records, repository-hosted covers, generated pages, and saved workflow documentation to `main` in commit `5d149256ffa538c91661a39796628c28f0d63af0`.
